@@ -67,10 +67,6 @@ Frontend deployed on Vercel
 Backend deployed on Render  
 Database hosted on MongoDB Atlas
 
----
-
-
-
 ## 👨‍💻 Author
 
   Ayush kumar
