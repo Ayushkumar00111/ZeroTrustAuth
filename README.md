@@ -30,7 +30,7 @@ Backend:
 - Add Task
 - Delete Task
 - Modern Dark UI
-- Responsive Design
+
 
 ---
 
