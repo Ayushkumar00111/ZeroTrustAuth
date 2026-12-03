@@ -69,4 +69,4 @@ Database hosted on MongoDB Atlas
 
 ## 👨‍💻 Author
 
-  Ayush kumar
+Develop by :- Ayush kumar
